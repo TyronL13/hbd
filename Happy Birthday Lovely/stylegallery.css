@@ -1,0 +1,161 @@
+@import url("https://fonts.googleapis.com/css2?family=Jost:wght@400;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Jost", sans-serif;
+}
+
+body {
+  background: linear-gradient(100deg, #ff5252, #ffbaba);
+  overflow: hidden;
+  transition: opacity 0.6s;
+}
+
+body.fade-out {
+  opacity: 0;
+}
+
+/* Background hearts */
+#canvas-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* Container */
+.slider-container {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 1;
+}
+
+/* Image Row */
+.slider-images {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  position: relative;
+  width: 90%;
+  transition: all 0.6s ease;
+  z-index: 2;
+}
+
+/* Each image block */
+.slider-img {
+  flex: 1;
+  height: 380px;
+  border-radius: 10px;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.8s ease;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+  z-index: 3;
+  opacity: 0.85;
+}
+
+.slider-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: all 0.8s ease;
+}
+
+/* On hover: slightly expand width */
+.slider-img:hover {
+  flex: 2;
+  opacity: 1;
+  z-index: 10;
+  transform: scale(1.05);
+}
+
+/* On click: stay expanded */
+.slider-img.active {
+  flex: 3;
+  opacity: 1;
+  z-index: 15;
+  transform: scale(1.08);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+/* Title overlay */
+.slider-img h1 {
+  position: absolute;
+  top: 50%;
+  left: -5%;
+  transform: rotate(270deg) translateY(-50%);
+  font-size: 32px;
+  color: #fff;
+  text-transform: uppercase;
+  font-weight: 700;
+  transition: 0.7s ease;
+}
+
+/* Details text */
+.details {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  z-index: 5;
+}
+
+.details h2,
+.details p {
+  color: #fff;
+  display: none;
+  text-transform: uppercase;
+  transition: all 0.5s ease;
+}
+
+/* Active state text visibility */
+.slider-img.active h1 {
+  display: none;
+}
+
+.slider-img.active .details h2,
+.slider-img.active .details p {
+  display: block;
+}
+
+/* Buttons under gallery */
+.gallery-btn-group {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 32px;
+  z-index: 10;
+  position: relative;
+}
+
+.btn {
+  background: linear-gradient(0deg, #ff2a2a, #ffbaba);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 50px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(236, 72, 153, 0.3);
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px rgba(236, 72, 153, 0.4);
+}

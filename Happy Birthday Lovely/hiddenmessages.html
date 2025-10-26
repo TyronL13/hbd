@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday, Future RN!❤️</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <link rel="stylesheet" href="hiddenmessages.css" />
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fff0f5;
+      margin: 0;
+      overflow-x: hidden;
+    }
+
+    .slider-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-top: 50px;
+    }
+
+    .slider-images {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .slider-img {
+      position: relative;
+      cursor: pointer;
+      width: 250px;
+      height: 250px;
+      overflow: hidden;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+      transition: transform 0.3s;
+    }
+
+    .slider-img:hover {
+      transform: scale(1.05);
+    }
+
+    .slider-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hidden-message {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(255, 255, 255, 0.95);
+      color: #333;
+      padding: 20px;
+      box-sizing: border-box;
+      opacity: 0;
+      transition: opacity 0.5s;
+      overflow-y: auto;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    .slider-img.active .hidden-message {
+      opacity: 1;
+    }
+
+    .gallery-btn-group {
+      margin-top: 30px;
+      display: flex;
+      gap: 20px;
+    }
+
+    .btn {
+      padding: 10px 20px;
+      background-color: #ff6b6b;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: background-color 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #ff8787;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div id="canvas-container"></div>
+
+  <section class="slider-container">
+    <div class="slider-images">
+      <!-- L -->
+      <div class="slider-img">
+        <img src="Cat Face GIF.gif" alt="L GIF" />
+        <div class="hidden-message">
+          <strong>L</strong><br>
+          You are a light that brightens every day, and your smile can chase away the darkest clouds. God created you to shine beautifully in this world, and I see His light in everything you do. Your presence inspires hope and joy wherever you go. May your light always continue to uplift those around you, and may you never doubt the beauty you bring into the world.<br>
+          <em>Matthew 5:14</em>
+        </div>
+      </div>
+
+      <!-- O -->
+      <div class="slider-img">
+        <img src="Cat Kitten GIF by Demic.gif" alt="O GIF" />
+        <div class="hidden-message">
+          <strong>O</strong><br>
+          You are outstanding in every way, and your kindness touches everyone you meet. God has given you unique gifts to share with the world, and I deeply admire the way you carry yourself with grace. Your heart is full of goodness and love, and your actions reflect the beauty of God’s creation. You inspire everyone around you just by being yourself, and I feel blessed to know someone as wonderful as you.<br>
+          <em>Psalm 139:14</em>
+        </div>
+      </div>
+
+      <!-- V -->
+      <div class="slider-img">
+        <img src="Cat Resting GIF.gif" alt="V GIF" />
+        <div class="hidden-message">
+          <strong>V</strong><br>
+          You are victorious over every challenge, and your strength and faith inspire me every day. God equips you to overcome anything that comes your way, and I see His victory reflected in your life and heart. Your courage and perseverance light a path for others to follow. Keep believing in yourself, for you are destined for greatness, and your journey will continue to inspire many.<br>
+          <em>1 Corinthians 15:57</em>
+        </div>
+      </div>
+
+      <!-- E -->
+      <div class="slider-img">
+        <img src="Cats Aww GIF by Yêu Lu.gif" alt="E GIF" />
+        <div class="hidden-message">
+          <strong>E</strong><br>
+          You have an encouraging heart that lifts everyone around you, and your words bring hope and comfort to those in need. God uses your kindness to bless many people, and I feel blessed just knowing someone as thoughtful as you exists. Your positivity spreads like sunshine, and your spirit has a way of making others feel seen and valued. Never stop sharing your love and encouragement, because the world needs more people like you.<br>
+          <em>1 Thessalonians 5:11</em>
+        </div>
+      </div>
+
+      <!-- L -->
+      <div class="slider-img">
+        <img src="Cats Cute Cat GIF by MOODMAN.gif" alt="L GIF" />
+        <div class="hidden-message">
+          <strong>L</strong><br>
+          You are deeply loved by God and by those around you, and your presence fills hearts with warmth and happiness. I am grateful for the joy and comfort you bring into my life, and your impact on others is immeasurable. You are cherished in ways that words cannot fully express, and your worth is far greater than you may realize. Always remember the love that surrounds you and how special you truly are.<br>
+          <em>Jeremiah 31:3</em>
+        </div>
+      </div>
+
+      <!-- Y -->
+      <div class="slider-img">
+        <img src="Cute Cat GIF by MOODMAN.gif" alt="Y GIF" />
+        <div class="hidden-message">
+          <strong>Y</strong><br>
+          Your youthful spirit brings life and joy to everyone around you, and your energy inspires others to see the beauty in every moment. God has blessed you with a heart full of hope and wonder, and I admire the way you approach life with enthusiasm and curiosity. Your spirit is bright, and your presence makes even ordinary days feel extraordinary. May your joy and vibrancy continue to touch everyone you meet and never fade.<br>
+          <em>1 Timothy 4:12</em>
+        </div>
+      </div>
+    </div>
+
+    <div class="gallery-btn-group">
+      <a href="gallery.html" class="btn">Back</a>
+      <a href="Pibirthday boss.html" class="btn">Done</a>
+    </div>
+  </section>
+
+  <script>
+    $(document).ready(function () {
+      $(".slider-img").on("click", function () {
+        $(".slider-img").removeClass("active");
+        $(this).addClass("active");
+      });
+    });
+  </script>
+</body>
+
+</html>
